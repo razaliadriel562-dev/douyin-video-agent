@@ -1,0 +1,4 @@
+interface:
+  display_name: "Douyin Video Agent"
+  short_description: "Generate practical Douyin AI-tool videos from an idea."
+  default_prompt: "Use $douyin-video-agent to create a publish-ready no-face Douyin video package from this AI tool topic."
